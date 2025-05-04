@@ -4,6 +4,7 @@
 
 ### v1.2
 Graphical rehaul
+
 Reorder the mess of file all in the main folder
 
 ### v1.1 - Done -
