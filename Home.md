@@ -5,7 +5,7 @@
 ### v1.2
 Graphical rehaul
 
-Reorder the mess of file all in the main folder
+Reorder the files in the main branch
 
 ### v1.1 - Done -
 New Features
